@@ -4,7 +4,7 @@ Notable changes to the dwv-angular viewer component library. The format is
 based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the
 project follows [Semantic Versioning](https://semver.org/).
 
-## [v0.11.0](https://github.com/ivmartel/dwv-angular/releases/tag/v0.11.0) - **/**/2026
+## [v0.11.0](https://github.com/ivmartel/dwv-angular/releases/tag/v0.11.0) - 30/11/2026
 
 ### Breaking changes
 
