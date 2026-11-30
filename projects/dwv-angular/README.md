@@ -26,7 +26,7 @@ Then, in the application:
    }
    ```
 
-2. **Include an Angular Material theme**: the components use the Material 3 system tokens (`--mat-sys-*`). For example in the global `styles.scss`:
+2. **Include an Angular Material theme**: the components use the Material 3 system tokens (`--mat-sys-*`). Also set a body font, the overlays and legend use the inherited one. For example in the global `styles.scss`:
 
    ```scss
    @use '@angular/material' as mat;
@@ -36,6 +36,10 @@ Then, in the application:
      @include mat.theme((
        color: mat.$azure-palette
      ));
+   }
+
+   body {
+     font-family: sans-serif;
    }
    ```
 
@@ -57,6 +61,18 @@ Then, in the application:
    })
    export class AppComponent {}
    ```
+
+5. **Raise the bundle budget**: dwv makes the initial bundle about 1.7 MB, above the 1 MB error budget of a new Angular CLI application, which fails the production build. Raise the `initial` budget of the production configuration in `angular.json`, for example:
+
+   ```json
+   {
+     "type": "initial",
+     "maximumWarning": "2MB",
+     "maximumError": "3MB"
+   }
+   ```
+
+The build warns that some dwv dependencies (`jszip`, `magic-wand-tool`) are not ESM. The warning is harmless; it can be silenced by listing them in the build `allowedCommonJsDependencies` option.
 
 See the [demo application](https://github.com/ivmartel/dwv-angular/tree/main/projects/dwv-angular-app) for a complete example.
 
@@ -96,6 +112,9 @@ The `<dwv-viewer>` component fills its container (`height: 100%`): its parent el
 ```css
 html, body, app-root {
   height: 100%;
+}
+body {
+  margin: 0;
 }
 app-root {
   display: block;
