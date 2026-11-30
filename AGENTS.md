@@ -89,7 +89,7 @@ look there for reference behaviour when adding features.
 - TypeScript is `strict`; do not loosen compiler or lint settings to make code pass.
 - Formatting (see `.editorconfig`): 2-space indent, single quotes in TS, final newline, no trailing whitespace.
 - Document classes, methods and non-obvious members with JSDoc comments (`/** ... */`), including `@param` and `@returns` for functions.
-- Unit tests sit next to the code and run in jsdom (`canvas` package provides canvas support). jsdom lacks some browser APIs (e.g. `DragEvent`); build them from `Event` in a helper as done in `content.component.spec.ts`. Add or update tests when changing component or service behaviour.
+- Unit tests sit next to the code and run in jsdom (`@napi-rs/canvas` package provides canvas support). jsdom lacks some browser APIs (e.g. `DragEvent`); build them from `Event` in a helper as done in `content.component.spec.ts`. Add or update tests when changing component or service behaviour.
 - Package manager is Yarn 4 (via Corepack). Do not use npm to install or add dependencies, and do not edit `yarn.lock` by hand.
 - The dwv web workers are served by the app, not by the library.
 - Do not patch dwv (no edits in `node_modules/dwv`, no `patch-package` or Yarn patches, no monkey-patching at runtime). If a fix or feature is needed in dwv itself, propose a pull request to the [dwv repository](https://github.com/ivmartel/dwv) instead.

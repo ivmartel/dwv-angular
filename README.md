@@ -4,7 +4,7 @@ Medical image viewer [Angular](https://angular.dev/) component using [DWV](https
  - [dwv-angular](./projects/dwv-angular): the viewer component library, the main deliverable of this repository
  - [dwv-angular-app](./projects/dwv-angular-app): demo Angular application integrating the dwv-angular component
 
-All coding/implementation contributions and comments are welcome. Releases should be ready for deployment otherwise download the code and install dependencies with a `yarn` or `npm` `install`.
+All coding/implementation contributions and comments are welcome. Releases should be ready for deployment otherwise download the code and install dependencies with `yarn install` (Yarn 4, via [Corepack](https://nodejs.org/api/corepack.html)).
 
 dwv-angular is not certified for diagnostic use. Released under GNU GPL-3.0 license (see [license.txt](license.txt)).
 
@@ -12,13 +12,17 @@ dwv-angular is not certified for diagnostic use. Released under GNU GPL-3.0 lice
 
 ## Available Scripts
 
- - `install`: install dependencies
- - `start`: serve with hot reload at localhost:4200
- - `lint`: run linting
- - `test`:  run unit tests with hot reload for the project specified as argument
+Run with `yarn run <script>`:
+ - `build-lib`: build the library (required before serving, building or testing the app)
+ - `watch-lib`: rebuild the library on change (development configuration)
+ - `start`: serve the demo app with hot reload at localhost:4200
  - `build`: build the project specified as argument
+ - `lint`: run linting
+ - `test`: run unit tests in watch mode for the project specified as argument
+ - `test-ci`: run all unit tests once, with coverage
+ - `clean`: clean the Angular cache
 
-This project was generated with [Angular CLI](https://angular.dev/cli) version 18.2.0.
+This project uses the [Angular CLI](https://angular.dev/cli).
 
 ## Steps to run the viewer from scratch
 

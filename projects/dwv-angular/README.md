@@ -1,6 +1,6 @@
 # dwv-angular
 
-Medical viewer [Angular](https://angular.io/) component using [DWV](https://github.com/ivmartel/dwv) (DICOM Web Viewer).
+Medical viewer [Angular](https://angular.dev/) component using [DWV](https://github.com/ivmartel/dwv) (DICOM Web Viewer).
 
 All coding/implementation contributions and comments are welcome.
 
@@ -51,7 +51,7 @@ app-root {
 The size can also be set directly on the element (`dwv-viewer { height: 600px; }`), or with `flex: 1` when it is inside a flex container.
 
 ## NPM
-[![npm](https://img.shields.io/npm/v/dwv-angular.svg)](https://www.npmjs.com/package/dwv-angular)
+[![npm](https://img.shields.io/npm/v/@ivmartel/dwv-angular.svg)](https://www.npmjs.com/package/@ivmartel/dwv-angular)
 
 Steps to publish:
 
