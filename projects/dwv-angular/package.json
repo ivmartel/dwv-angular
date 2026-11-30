@@ -13,13 +13,13 @@
     "access": "public"
   },
   "peerDependencies": {
-    "@angular/common": "^18.2.0",
-    "@angular/cdk": "^18.2.0",
-    "@angular/core": "^18.2.0",
-    "@angular/material": "^18.2.0"
+    "@angular/common": "^22.0.0",
+    "@angular/cdk": "^22.0.0",
+    "@angular/core": "^22.0.0",
+    "@angular/material": "^22.0.0"
   },
   "dependencies": {
-    "dwv": "^0.34.0",
+    "dwv": "^0.37.0",
     "tslib": "^2.3.0"
   },
   "sideEffects": false
