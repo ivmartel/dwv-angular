@@ -4,7 +4,61 @@ Medical viewer [Angular](https://angular.dev/) component using [DWV](https://git
 
 All coding/implementation contributions and comments are welcome.
 
-dwv-angular is not certified for diagnostic use. Released under GNU GPL-3.0 license (see [license.txt](../../license.txt)).
+dwv-angular is not certified for diagnostic use. Released under GNU GPL-3.0 license (see [license.txt](license.txt)).
+
+## Setup
+
+Install the package (`dwv` comes as a dependency) and Angular Material:
+
+```sh
+yarn add @ivmartel/dwv-angular @angular/material @angular/cdk
+```
+
+Then, in the application:
+
+1. **Serve the dwv web workers**: they decode compressed data (JPEG, JPEG 2000, RLE) and must be available in the `assets/workers` folder (relative to the calling html). With the Angular CLI, add to the build `assets` in `angular.json`:
+
+   ```json
+   {
+     "glob": "**/*",
+     "input": "node_modules/dwv/dist/assets",
+     "output": "/assets"
+   }
+   ```
+
+2. **Include an Angular Material theme**: the components use the Material 3 system tokens (`--mat-sys-*`). For example in the global `styles.scss`:
+
+   ```scss
+   @use '@angular/material' as mat;
+
+   html {
+     color-scheme: light dark;
+     @include mat.theme((
+       color: mat.$azure-palette
+     ));
+   }
+   ```
+
+3. **Load the Material Icons font**, for example in `index.html`:
+
+   ```html
+   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+   ```
+
+4. **Import the component** (standalone) and use it in a template:
+
+   ```ts
+   import { DwvViewerComponent } from '@ivmartel/dwv-angular';
+
+   @Component({
+     selector: 'app-root',
+     imports: [DwvViewerComponent],
+     template: '<dwv-viewer></dwv-viewer>'
+   })
+   export class AppComponent {}
+   ```
+
+See the [demo application](https://github.com/ivmartel/dwv-angular/tree/main/projects/dwv-angular-app) for a complete example.
 
 ## Inputs
 
