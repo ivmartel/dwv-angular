@@ -4,7 +4,7 @@ Medical viewer [Angular](https://angular.dev/) component using [DWV](https://git
 
 All coding/implementation contributions and comments are welcome.
 
-dwv-angular is not certified for diagnostic use. Released under GNU GPL-3.0 license (see [license.txt](license.txt)).
+dwv-angular is not certified for diagnostic use. Released under GNU GPL-3.0 license (see [license.txt](https://github.com/ivmartel/dwv-angular/blob/main/license.txt)).
 
 ## Setup
 

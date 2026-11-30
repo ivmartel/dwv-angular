@@ -10,9 +10,20 @@
       "prefix": "dwv",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/dwv-angular/ng-package.json"
+            "tsConfig": "projects/dwv-angular/tsconfig.lib.prod.json",
+            "outputPath": "dist/dwv-angular",
+            "assets": [
+              {
+                "glob": "license.txt",
+                "input": ".",
+                "output": "."
+              }
+            ],
+            "allowedNonPeerDependencies": [
+              "^dwv$"
+            ]
           },
           "configurations": {
             "production": {

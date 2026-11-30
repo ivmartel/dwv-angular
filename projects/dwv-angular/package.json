@@ -9,6 +9,9 @@
     "type": "git",
     "url": "git://github.com/ivmartel/dwv-angular.git"
   },
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "publishConfig": {
     "access": "public"
   },
