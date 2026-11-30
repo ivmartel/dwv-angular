@@ -96,7 +96,7 @@ The resize handle is a vertical strip on the left edge of the open panel.
 | --- | --- |
 | Panel and toggle strip background | Surface container colour (fallback: on surface at 12% over transparent) |
 | Panel and toggle strip border | 1px left, outline variant colour |
-| Toggle | 24px icon button, 18px icon |
+| Toggle | 24px icon button, 18px icon, 24px touch target (a larger one would stick out of the toggle strip and make the page scroll sideways) |
 | Toggle strip padding | 4px top, 2px left and right |
 | Panel header padding | 4px top, 2px right |
 | Panel body padding | 0 top, 8px right, bottom and left |

@@ -5,6 +5,9 @@
 /* small toggle button */
 .toggle {
   --mat-icon-button-state-layer-size: 24px;
+  /* touch target the size of the button: the default 48px one
+    sticks out of the closed panel strip and overflows the page */
+  --mat-icon-button-touch-target-size: 24px;
   width: 24px;
   height: 24px;
   padding: 0;
