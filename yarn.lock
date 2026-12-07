@@ -419,19 +419,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@angular/material@npm:^22.3.0":
-  version: 22.3.0
-  resolution: "@angular/material@npm:22.3.0"
+"@angular/material@npm:^22.3.2":
+  version: 22.3.2
+  resolution: "@angular/material@npm:22.3.2"
   dependencies:
     tslib: "npm:^2.3.0"
   peerDependencies:
-    "@angular/cdk": 22.3.0
+    "@angular/cdk": 22.3.2
     "@angular/common": ^22.0.0 || ^23.0.0
     "@angular/core": ^22.0.0 || ^23.0.0
     "@angular/forms": ^22.0.0 || ^23.0.0
     "@angular/platform-browser": ^22.0.0 || ^23.0.0
     rxjs: ^6.5.3 || ^7.4.0
-  checksum: 10c0/4acd6a4e38ac25b87d84b19341ec9cb78129b7b3bb4026a58456141a8a9eaa698323708b773afd1f907a9775b7fc4a3403f2e2d345bece7c4f8eb14ad7ef0a8e
+  checksum: 10c0/d7ee553786ac0787bd1104c4db6d2fc7c7ae4a8b079ddc13f94972be2aacba05df17cc78068104f4eb29331ac87ce0f96ca023b3a7916de08875c326d8089d2d
   languageName: node
   linkType: hard
 
@@ -3718,7 +3718,7 @@ __metadata:
     "@angular/compiler-cli": "npm:^22.3.0"
     "@angular/core": "npm:^22.3.0"
     "@angular/forms": "npm:^22.3.0"
-    "@angular/material": "npm:^22.3.0"
+    "@angular/material": "npm:^22.3.2"
     "@angular/platform-browser": "npm:^22.3.0"
     "@angular/platform-browser-dynamic": "npm:^22.3.0"
     "@angular/service-worker": "npm:^22.3.0"
