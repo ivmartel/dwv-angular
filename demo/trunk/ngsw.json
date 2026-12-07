@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1796633315254,
+  "timestamp": 1796636082166,
   "index": "/dwv-angular/demo/trunk/index.html",
   "assetGroups": [
     {
@@ -13,7 +13,7 @@
       "urls": [
         "/dwv-angular/demo/trunk/favicon.ico",
         "/dwv-angular/demo/trunk/index.html",
-        "/dwv-angular/demo/trunk/main-QIHGA6TG.js",
+        "/dwv-angular/demo/trunk/main-KTK7H5QL.js",
         "/dwv-angular/demo/trunk/manifest.webmanifest",
         "/dwv-angular/demo/trunk/styles-5V2NYM5Z.css"
       ],
@@ -50,8 +50,8 @@
     "/dwv-angular/demo/trunk/assets/icons/icon-72x72.png": "675cc26a88e1ff781f540b4ace55c04aba7c7987",
     "/dwv-angular/demo/trunk/assets/icons/icon-96x96.png": "506f85975d19d0879a4a25984270c7613c3baad8",
     "/dwv-angular/demo/trunk/favicon.ico": "f2c13e666b0fd4a3239df69e908221fb37ea24ed",
-    "/dwv-angular/demo/trunk/index.html": "bc5b3c605793ce60bbc17f9bc950c2412f35b3b1",
-    "/dwv-angular/demo/trunk/main-QIHGA6TG.js": "9af891a5a1b34e5b8162703b7a5907573b1294f4",
+    "/dwv-angular/demo/trunk/index.html": "48281aa230c75cb4e6b7fc95e616168071fa563a",
+    "/dwv-angular/demo/trunk/main-KTK7H5QL.js": "bbabff491c51ac0c487cd96809c7b42c6925d593",
     "/dwv-angular/demo/trunk/manifest.webmanifest": "e334505c421973bfbaaa72af91a80be6bf7f3b5a",
     "/dwv-angular/demo/trunk/styles-5V2NYM5Z.css": "5d0afffe58910f089176174389c991d768d03b4c"
   },
