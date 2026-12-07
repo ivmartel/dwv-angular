@@ -31,7 +31,7 @@
     "@angular/core": "^22.3.0",
     "@angular/forms": "^22.3.0",
     "@angular/material": "^22.3.2",
-    "@angular/platform-browser": "^22.3.0",
+    "@angular/platform-browser": "^22.3.2",
     "@angular/platform-browser-dynamic": "^22.3.0",
     "@angular/service-worker": "^22.3.0",
     "add": "2.0.9",
