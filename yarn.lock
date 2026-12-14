@@ -385,13 +385,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@angular/core@npm:^22.3.0":
-  version: 22.3.0
-  resolution: "@angular/core@npm:22.3.0"
+"@angular/core@npm:^22.3.3":
+  version: 22.3.3
+  resolution: "@angular/core@npm:22.3.3"
   dependencies:
     tslib: "npm:^2.3.0"
   peerDependencies:
-    "@angular/compiler": 22.3.0
+    "@angular/compiler": 22.3.3
     rxjs: ^6.5.3 || ^7.4.0
     zone.js: ~0.15.0 || ~0.16.0
   peerDependenciesMeta:
@@ -399,7 +399,7 @@ __metadata:
       optional: true
     zone.js:
       optional: true
-  checksum: 10c0/e40c59d8baac3ca4c48fde761f5bec92e3549e0817eb1a7636ed14d3a392a042bb584f04fd55411edc40559d7db35ac89663e65c3104b8f9f7b4958655421445
+  checksum: 10c0/762aa7c06d064a2923864e11fd491a3a49ff482184618242ad6b8df05d39a38ed00d454572332ed7bb23c1b1a078cc695bedf0192c511d38af87fe04131eae0d
   languageName: node
   linkType: hard
 
@@ -3725,7 +3725,7 @@ __metadata:
     "@angular/common": "npm:^22.3.0"
     "@angular/compiler": "npm:^22.3.0"
     "@angular/compiler-cli": "npm:^22.3.2"
-    "@angular/core": "npm:^22.3.0"
+    "@angular/core": "npm:^22.3.3"
     "@angular/forms": "npm:^22.3.0"
     "@angular/material": "npm:^22.3.2"
     "@angular/platform-browser": "npm:^22.3.2"
