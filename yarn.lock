@@ -465,17 +465,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@angular/service-worker@npm:^22.3.0":
-  version: 22.3.0
-  resolution: "@angular/service-worker@npm:22.3.0"
+"@angular/service-worker@npm:^22.3.3":
+  version: 22.3.3
+  resolution: "@angular/service-worker@npm:22.3.3"
   dependencies:
     tslib: "npm:^2.3.0"
   peerDependencies:
-    "@angular/core": 22.3.0
+    "@angular/core": 22.3.3
     rxjs: ^6.5.3 || ^7.4.0
   bin:
     ngsw-config: ngsw-config.js
-  checksum: 10c0/761a502a86a5ee768fa3d333d426dbfdc0ea35207b0323d1b4f238bce3de9520f35b68ab8e685c81a590f06a56d6bb1cea9fa6589be18712f2535b053fe42db7
+  checksum: 10c0/e23ca557295cb7e1a859d3e3ef5dabcd6a8640ba830017b5a85e5f17be583003c46c47e7711ab620a8d9d5fdd837304692bbe3889d6e6c95c483414cfd2ad88e
   languageName: node
   linkType: hard
 
@@ -3730,7 +3730,7 @@ __metadata:
     "@angular/material": "npm:^22.3.2"
     "@angular/platform-browser": "npm:^22.3.2"
     "@angular/platform-browser-dynamic": "npm:^22.3.0"
-    "@angular/service-worker": "npm:^22.3.0"
+    "@angular/service-worker": "npm:^22.3.3"
     "@eslint/js": "npm:^10.0.1"
     "@napi-rs/canvas": "npm:^1.0.13"
     "@types/jsdom": "npm:^30"
