@@ -197,14 +197,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@angular/animations@npm:^22.3.3":
-  version: 22.3.3
-  resolution: "@angular/animations@npm:22.3.3"
+"@angular/animations@npm:^22.3.4":
+  version: 22.3.4
+  resolution: "@angular/animations@npm:22.3.4"
   dependencies:
     tslib: "npm:^2.3.0"
   peerDependencies:
-    "@angular/core": 22.3.3
-  checksum: 10c0/1640f5330e72d19db2d086f5a6d0807cdf0a06b8be360df68798acc309fb7d5e25cda2f9842e6a3e0589392eb2935edbb998ddbee1605b8608e4c0fc81c0f426
+    "@angular/core": 22.3.4
+  checksum: 10c0/666468a4076be35b1e96b31c6c49ca317b10f9c11e8b756dcf9e831b8e4d58b05763349e1ac91cfb25e896f84a1ead26d0ab1395199910c662698f6c82b8f844
   languageName: node
   linkType: hard
 
@@ -3718,7 +3718,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "dwv-angular@workspace:."
   dependencies:
-    "@angular/animations": "npm:^22.3.3"
+    "@angular/animations": "npm:^22.3.4"
     "@angular/build": "npm:^22.3.1"
     "@angular/cdk": "npm:^22.3.3"
     "@angular/cli": "npm:^22.3.1"
