@@ -376,12 +376,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@angular/compiler@npm:^22.3.3":
-  version: 22.3.3
-  resolution: "@angular/compiler@npm:22.3.3"
+"@angular/compiler@npm:^22.3.4":
+  version: 22.3.4
+  resolution: "@angular/compiler@npm:22.3.4"
   dependencies:
     tslib: "npm:^2.3.0"
-  checksum: 10c0/8e9621006260f9a97a8e8579fa1842eae34ee9ffbe0618574d169808d9de5069ac9e41f510172f23906e1fb2cfbd7b86d92eca8a562cc7ffdba8e25ba5d99178
+  checksum: 10c0/75945dbd36741d34bb5bdc2affca4c788ee5fb97711202271b470f59aa97170b249fbab61c1dca4c831d4089f3264b9366acbaf8e06374e6b5a135883afb2fac
   languageName: node
   linkType: hard
 
@@ -3723,7 +3723,7 @@ __metadata:
     "@angular/cdk": "npm:^22.3.3"
     "@angular/cli": "npm:^22.3.1"
     "@angular/common": "npm:^22.3.4"
-    "@angular/compiler": "npm:^22.3.3"
+    "@angular/compiler": "npm:^22.3.4"
     "@angular/compiler-cli": "npm:^22.3.3"
     "@angular/core": "npm:^22.3.4"
     "@angular/forms": "npm:^22.3.3"
