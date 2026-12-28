@@ -435,17 +435,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@angular/platform-browser-dynamic@npm:^22.3.3":
-  version: 22.3.3
-  resolution: "@angular/platform-browser-dynamic@npm:22.3.3"
+"@angular/platform-browser-dynamic@npm:^22.3.4":
+  version: 22.3.4
+  resolution: "@angular/platform-browser-dynamic@npm:22.3.4"
   dependencies:
     tslib: "npm:^2.3.0"
   peerDependencies:
-    "@angular/common": 22.3.3
-    "@angular/compiler": 22.3.3
-    "@angular/core": 22.3.3
-    "@angular/platform-browser": 22.3.3
-  checksum: 10c0/dbd339f5b9f7ae0157d79b12d2ad3cda42082bcee0345984d543b1851ed676a6b00647a11408f2fa00ff4de59ae08d6341c14fef14bad717ec2159534d4d20d2
+    "@angular/common": 22.3.4
+    "@angular/compiler": 22.3.4
+    "@angular/core": 22.3.4
+    "@angular/platform-browser": 22.3.4
+  checksum: 10c0/2f3772e43799fe779534c6c93676282a170b3704daf0068947a65573361e4d0fcfaa4318ba444e8e412a9826b55a1d6599f49e75ff18d48d24c8b9b990fcc587
   languageName: node
   linkType: hard
 
@@ -3732,7 +3732,7 @@ __metadata:
     "@angular/forms": "npm:^22.3.3"
     "@angular/material": "npm:^22.3.3"
     "@angular/platform-browser": "npm:^22.3.4"
-    "@angular/platform-browser-dynamic": "npm:^22.3.3"
+    "@angular/platform-browser-dynamic": "npm:^22.3.4"
     "@angular/service-worker": "npm:^22.3.4"
     "@eslint/js": "npm:^10.0.1"
     "@napi-rs/canvas": "npm:^1.0.13"
